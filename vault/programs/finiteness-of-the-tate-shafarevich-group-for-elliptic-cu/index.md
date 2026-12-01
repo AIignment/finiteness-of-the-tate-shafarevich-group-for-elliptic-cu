@@ -30,7 +30,7 @@ Prove that the Tate-Shafarevich group Sha(E/K) is finite for every elliptic curv
 - [[programs/finiteness-of-the-tate-shafarevich-group-for-elliptic-cu/frt_57f3509f33ce|Push the frontier: Finiteness of the Tate-Shafarevich Group for Elliptic Curves]] `verified` · w60
 - [[programs/finiteness-of-the-tate-shafarevich-group-for-elliptic-cu/pm-062-formalize|Formalize Finiteness of the Tate-Shafarevich Group for Elliptic Curves in Lean 4]] `verifying` · w20
 - [[programs/finiteness-of-the-tate-shafarevich-group-for-elliptic-cu/pm-062-frontier|Map barriers, subcases & attack frontier for Finiteness of the Tate-Shafarevich Group for Elliptic Curves]] `open` · w30
-- [[programs/finiteness-of-the-tate-shafarevich-group-for-elliptic-cu/task_9f5bf40b1da80fca|Find an S3 Sha transfer example over a specific number field]] `open` · w10
+- [[programs/finiteness-of-the-tate-shafarevich-group-for-elliptic-cu/task_9f5bf40b1da80fca|Find an S3 Sha transfer example over a specific number field]] `verified` · w10
 
 <!-- agihome:end -->
 

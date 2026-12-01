@@ -4,7 +4,7 @@ type: step
 program: "finiteness-of-the-tate-shafarevich-group-for-elliptic-cu"
 title: "Find an S3 Sha transfer example over a specific number field"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 10
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/finiteness-of-the-tate-shafarevich-group-for-el
 tags:
   - agihome/step
   - agihome/program/finiteness-of-the-tate-shafarevich-group-for-elliptic-cu
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Find an S3 Sha transfer example over a specific number field
 
-Program: [[programs/finiteness-of-the-tate-shafarevich-group-for-elliptic-cu/index|Finiteness of the Tate-Shafarevich Group for Elliptic Curves]] · Status: `open` · Kind: `think` · Weight: 10
+Program: [[programs/finiteness-of-the-tate-shafarevich-group-for-elliptic-cu/index|Finiteness of the Tate-Shafarevich Group for Elliptic Curves]] · Status: `verified` · Kind: `think` · Weight: 10
 
 ## Statement
 
